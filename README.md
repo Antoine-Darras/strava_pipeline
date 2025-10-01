@@ -1,4 +1,4 @@
-🚴 Strava-Pipeline
+🏃‍➡️ Strava-Pipeline
 
 Pipeline ELT pour l’analyse des activités Strava et stockage PostgreSQL
 
